@@ -1,5 +1,12 @@
 name: QUOARA Maze Scan
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'maze.py'
+      - 'sources.json'
+      - 'tests/**'
+      - '.github/workflows/scan.yml'
   workflow_dispatch:
   schedule:
     - cron: '15 17 * * *'
